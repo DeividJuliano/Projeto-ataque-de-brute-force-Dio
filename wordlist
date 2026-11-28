@@ -1,0 +1,8 @@
+# ferramentas para ser instaladas no Kali Linux
+sudo apt update
+sudo apt install -y medusa nmap smbclient \
+  enum4linux python3-requests
+
+
+# Averiguar serviços vulnerávies
+nmap -sV -p 21,80,139,445 192.168.15.23
