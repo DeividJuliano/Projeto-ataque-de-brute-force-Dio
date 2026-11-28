@@ -1,0 +1,8 @@
+# Os comandos abaixo deve ser usado no kali linux, em que cria listas com apenas 
+#três usuários e três senhas, permitindo um teste pequeno e reproduzível.
+
+mkdir -p security-authentication-lab/{wordlists,scripts,evidencias,relatorio}
+cd security-authentication-lab
+
+printf '%s\n' admin user msfadmin > wordlists/usuarios.txt
+printf '%s\n' 123456 password msfadmin > wordlists/senhas.txt
