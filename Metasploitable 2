@@ -1,3 +1,8 @@
 O Metasploitable 2 é uma máquina virtual Linux (baseada no Ubuntu 8.04) propositalmente vulnerável
-Ela receberá ataques de alguams ferramentas do Kali Linux instale o Metasploitable 2 e o Kali Linux 
-em uma máquina virtual na mesma rede. 
+Ela receberá ataques de alguams ferramentas do Kali Linux. 
+Instale o Metasploitable 2 e o Kali Linux em uma máquina virtual na mesma rede. 
+A senha e usuário padrão do Metasploitable é msfadmin, após logar no Metasploitable 2
+digite o comando ip a para saber o ip e usa-lo para ser atacado pelo Kali Linux.
+
+
+ 
